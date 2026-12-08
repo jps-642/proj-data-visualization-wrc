@@ -6,4 +6,4 @@ O objetivo deste trabalho é a implementação de conceitos e boas práticas de 
 
 ## Dataset
 
-Este foi o dataset utilizado para desenvolver o projeto: .
+Esse foi o dataset utilizado para desenvolver o projeto: [dataset](https://github.com/jps-642/proj-data-visualization-wrc/blob/main/01-introducao/wrc-winners-dataset.csv).
