@@ -2,31 +2,35 @@
 
 ## Introdução
 
-Este repositório reúne meu trabalho de conclusão da disciplina de Visualização de Dados, integrante do MBA em Engenharia de Dados. O objetivo deste trabalho é a implementação de conceitos e boas práticas de visualização de dados em um projeto acadêmico. O dataset escolhido foi o de vencedores da corrida de rally WRC, contendo o histórico de 1977 até 2026. Escolhi essa temática porque sou amador das corridas de rally. Vejo as competições como uma forma de cada equipe colocar à prova a engenhosidade de suas criações e exigir o máximo de habilidade de cada piloto. Esse projeto também foi uma forma que encontrei para aprender um pouco mais sobre as corridas de rally.
+Este repositório reúne meu trabalho de conclusão da disciplina de Visualização de Dados, integrante do MBA em Engenharia de Dados. O objetivo é aplicar conceitos e boas práticas de visualização de dados em um projeto acadêmico.
+
+O dataset escolhido reúne o histórico de vencedores do Campeonato Mundial de Rally (WRC), abrangendo o período de 1977 a 2026.
+
+A escolha do tema também tem uma motivação pessoal, pois sou entusiasta das corridas de rally. Vejo as competições como uma oportunidade para cada equipe colocar à prova a engenhosidade de suas criações e exigir o máximo das habilidades de cada piloto. Além disso, o projeto representa uma oportunidade de conhecer melhor a história e as características dessa modalidade.
 
 ## Dataset
 
-Esse foi o dataset utilizado para desenvolver o projeto: [dataset](https://github.com/jps-642/proj-data-visualization-wrc/blob/main/01-introducao/wrc-winners-dataset.csv).
+Este foi o dataset utilizado no desenvolvimento do projeto: [WRC Winners Dataset](https://github.com/jps-642/proj-data-visualization-wrc/blob/main/01-introducao/wrc-winners-dataset.csv).
 
 ## Objetivo
 
-O desenvolvimento do projeto foi guiado por duas perguntas principais. Para seleção das perguntas foi utilizado como critério os níveis de cardinalidade dos atributos. Pois quanto maior a cardinalidade dos atributos, mais difícil é criar visualizações. Isto se torna ainda mais complexo de gerenciar quando a alta cardinalidade de um atributo é combinada a outro atributo, geralmente criando um problema de maldição da dimensionalidade.
+O desenvolvimento do projeto foi orientado por perguntas exploratórias sobre o histórico de vitórias do WRC.
 
-### Critérios:
+### Critérios para seleção das perguntas
 
-| cardinalidade_atributo_por_total_registros | complexidade_plotagem |
-|--------------------------------------------|-----------------------|
-| < 25%                                      | Baixa                 |
-| >= 25% e < 70%                             | Média                 |
-| >= 70%                                     | Alta                  |
+A seleção das perguntas foi orientada principalmente pela cardinalidade dos atributos presentes no dataset. A cardinalidade representa a quantidade de valores distintos de um atributo e pode influenciar a complexidade de sua representação visual.
+
+Atributos com maior cardinalidade podem apresentar desafios adicionais de visualização, especialmente quando possuem muitas categorias distintas ou quando são combinados com outros atributos. Nesses casos, a quantidade de informações a serem representadas pode dificultar a identificação de padrões e a interpretação dos resultados.
+
+Outro aspecto considerado foi a dimensionalidade, ou seja, a quantidade de atributos envolvidos em uma análise. A combinação de diferentes atributos amplia as possibilidades de investigação, mas também pode aumentar a complexidade das visualizações, exigindo maior atenção à organização e à comunicação das informações.
+
+Com base nesses conceitos, foram selecionadas duas perguntas que exploram diferentes perspectivas do histórico de vitórias do WRC, priorizando atributos com menor quantidade de valores distintos.
 
 ### Perguntas levantadas
 
-| pergunta                                                      | natureza_pergunta | atributo_principal  | cardinalidade_atributo | cardinalidade_atributo_por_total_registros | complexidade_plotagem | ord_complexidade_plotagem |
-|---------------------------------------------------------------|-------------------|---------------------|------------------------|--------------------------------------------|-----------------------|---------------------------|
-| A nacionalidade do piloto tem alguma relação com as vitórias? | Descritiva        | driver_nationality  | 10                     | 20%                                        | Baixa                 | 1                         |
-| O que os pilotos vencedores tem em comum?                     | Descritiva        | driver              | 23                     | 46%                                        | Média                 | 2                         |
-| Como mudou a concentração de títulos ao longo dos anos?       | Descritiva        | wrc_season          | 50                     | 100%                                       | Alta                  | 3                         |
-| Como mudou o domínio dos países ao longo dos anos?            | Descritiva        | wrc_season          | 50                     | 100%                                       | Alta                  | 3                         |
+| Pergunta | Natureza | Atributo principal |
+|---|---|---|
+| A nacionalidade do piloto tem alguma relação com as vitórias? | Descritiva | driver_nationality |
+| O que os pilotos vencedores têm em comum? | Descritiva | driver |
 
-Embora fosse possível, agrupar registros dentro de categorias para diminuir o a cardinalidade do atributo wrc_season, agrupando por exemplo por décadas, ainda sim, cada década continuaria tendo 10 registros diferentes de vitórias, fazendo com que contar uma história usando o histórico estivesse suscetível novamente ao nível de cardinalidade anterior, onde cada linha é um registro. Isto tornaria particularmente difícil contar uma história dos 50 anos de competição utilizando recursos de visualização de dados. Por esta razão, optei por evitar níveis de complexidade que dificultassem responder aos questionamentos selecionados.
+A intenção é explorar diferentes perspectivas do dataset e desenvolver visualizações capazes de comunicar os resultados de maneira clara, considerando os desafios relacionados à quantidade de categorias e à combinação de atributos.
