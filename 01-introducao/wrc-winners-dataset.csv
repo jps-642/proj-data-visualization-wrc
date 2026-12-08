@@ -1,0 +1,51 @@
+wrc_season,driver,driver_experience,driver_nationality,car,car_manufecturer,car_drivetrain,car_body_style
+1977,Sandro Munari,12,Italy,Stratos HF,Lancia,RWD,Sedan
+1978,Markku Alén,9,Finland,131 Abarth,Fiat,RWD,Sedan
+1979,Björn Waldegård,16,Sweden,Escort RS1800,Ford,RWD,Hatchback
+1980,Walter Röhrl,12,West Germany,131 Abarth,Fiat,RWD,Sedan
+1981,Ari Vatanen,11,Finland,Escort RS1800,Ford,RWD,Hatchback
+1982,Walter Röhrl,14,West Germany,Ascona 400,Opel,RWD,Sedan
+1983,Hannu Mikkola,20,Finland,Quattro A1/A2,Audi,AWD,Sedan
+1984,Stig Blomqvist,20,Sweden,Quattro A2/Sport Quattro,Audi,AWD,Sedan
+1985,Timo Salonen,11,Finland,205 T16/E2,Peugeot,AWD,Hatchback
+1986,Juha Kankkunen,8,Finland,205 T16 E2,Peugeot,AWD,Hatchback
+1987,Juha Kankkunen,9,Finland,Delta HF,Lancia,AWD,Hatchback
+1988,Miki Biasion,9,Italy,Delta HF/Integrale,Lancia,AWD,Hatchback
+1989,Miki Biasion,10,Italy,Delta Integrale 16V,Lancia,AWD,Hatchback
+1990,Carlos Sainz,10,Spain,Celica GT-Four ST165,Toyota,AWD,Sedan
+1991,Juha Kankkunen,13,Finland,Delta HF Integrale 16V,Lancia,AWD,Hatchback
+1992,Carlos Sainz,12,Spain,Celica Turbo ST185,Toyota,AWD,Sedan
+1993,Juha Kankkunen,15,Finland,Celica Turbo ST185,Toyota,AWD,Sedan
+1994,Didier Auriol,14,France,Celica Turbo ST185,Toyota,AWD,Sedan
+1995,Colin McRae,9,United Kingdom,Impreza 555,Subaru,AWD,Sedan
+1996,Tommi Mäkinen,11,Finland,Lancer Evolution III,Mitsubishi,AWD,Sedan
+1997,Tommi Mäkinen,12,Finland,Lancer Evolution IV,Mitsubishi,AWD,Sedan
+1998,Tommi Mäkinen,13,Finland,Lancer Evolution IV/Evolution V,Mitsubishi,AWD,Sedan
+1999,Tommi Mäkinen,14,Finland,Lancer Evolution VI,Mitsubishi,AWD,Sedan
+2000,Marcus Grönholm,13,Finland,206,Peugeot,AWD,Hatchback
+2001,Richard Burns,12,United Kingdom,Impreza 2001,Subaru,AWD,Sedan
+2002,Marcus Grönholm,15,Finland,206,Peugeot,AWD,Hatchback
+2003,Petter Solberg,7,Norway,Impreza 2003,Subaru,AWD,Sedan
+2004,Sébastien Loeb,9,France,Xsara,Citroën,AWD,Hatchback
+2005,Sébastien Loeb,10,France,Xsara,Citroën,AWD,Hatchback
+2006,Sébastien Loeb,11,France,Xsara,Citroën,AWD,Hatchback
+2007,Sébastien Loeb,12,France,C4,Citroën,AWD,Hatchback
+2008,Sébastien Loeb,13,France,C4,Citroën,AWD,Hatchback
+2009,Sébastien Loeb,14,France,C4,Citroën,AWD,Hatchback
+2010,Sébastien Loeb,15,France,C4,Citroën,AWD,Hatchback
+2011,Sébastien Loeb,16,France,DS3,Citroën,AWD,Hatchback
+2012,Sébastien Loeb,17,France,DS3,Citroën,AWD,Hatchback
+2013,Sébastien Ogier,8,France,Polo R,Volkswagen,AWD,Hatchback
+2014,Sébastien Ogier,9,France,Polo R,Volkswagen,AWD,Hatchback
+2015,Sébastien Ogier,10,France,Polo R,Volkswagen,AWD,Hatchback
+2016,Sébastien Ogier,11,France,Polo R,Volkswagen,AWD,Hatchback
+2017,Sébastien Ogier,12,France,Fiesta,Ford,AWD,Hatchback
+2018,Sébastien Ogier,13,France,Fiesta,Ford,AWD,Hatchback
+2019,Ott Tänak,13,Estonia,Yaris,Toyota,AWD,Hatchback
+2020,Sébastien Ogier,15,France,Yaris,Toyota,AWD,Hatchback
+2021,Sébastien Ogier,16,France,Yaris,Toyota,AWD,Hatchback
+2022,Kalle Rovanperä,9,Finland,GR Yaris,Toyota,AWD,Hatchback
+2023,Kalle Rovanperä,10,Finland,GR Yaris,Toyota,AWD,Hatchback
+2024,Thierry Neuville,17,Belgium,i20 N,Hyundai,AWD,Hatchback
+2025,Sébastien Ogier,20,France,GR Yaris,Toyota,AWD,Hatchback
+2026,Elfyn Evans,20,United Kingdom,GR Yaris,Toyota,AWD,Hatchback
