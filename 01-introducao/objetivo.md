@@ -10,7 +10,7 @@ Esse foi o dataset utilizado para desenvolver o projeto: [dataset](https://githu
 
 ## Objetivo
 
-O desenvolvimento do projeto foi guiado por duas perguntas principais. Para seleção das perguntas foi utilizado como critério os níveis de dimensionalidade dos atributos. Pois quanto maior a dimensionalidade dos atributos, mais difícil é criar visualizações. Isto se torna ainda mais complexo de gerenciar quando a alta dimensionalidade de um atributo é combinada a outro atributo, geralmente criando um problema de maldição da dimensionalidade.
+O desenvolvimento do projeto foi guiado por duas perguntas principais. Para seleção das perguntas foi utilizado como critério os níveis de cardinalidade dos atributos. Pois quanto maior a cardinalidade dos atributos, mais difícil é criar visualizações. Isto se torna ainda mais complexo de gerenciar quando a alta cardinalidade de um atributo é combinada a outro atributo, geralmente criando um problema de maldição da dimensionalidade.
 
 ### Critérios:
 
@@ -28,3 +28,5 @@ O desenvolvimento do projeto foi guiado por duas perguntas principais. Para sele
 | O que os pilotos vencedores tem em comum?                     | Descritiva        | driver              | 23                     | 46%                                        | Média                 | 2                         |
 | Como mudou a concentração de títulos ao longo dos anos?       | Descritiva        | wrc_season          | 50                     | 100%                                       | Alta                  | 3                         |
 | Como mudou o domínio dos países ao longo dos anos?            | Descritiva        | wrc_season          | 50                     | 100%                                       | Alta                  | 3                         |
+
+Embora fosse possível, agrupar registros dentro de categorias para diminuir o a cardinalidade do atributo wrc_season, agrupando por exemplo por décadas, ainda sim, cada década continuaria tendo 10 registros diferentes de vitórias, fazendo com que contar uma história usando o histórico estivesse suscetível novamente ao nível de cardinalidade anterior, onde cada linha é um registro. Isto tornaria particularmente difícil contar uma história dos 50 anos de competição utilizando recursos de visualização de dados. Por esta razão, optei por evitar níveis de complexidade que dificultassem responder aos questionamentos selecionados.
