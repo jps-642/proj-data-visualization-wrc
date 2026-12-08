@@ -6,7 +6,7 @@ Este repositório reúne meu trabalho de conclusão da disciplina de Visualizaç
 
 O dataset escolhido reúne o histórico de vencedores do Campeonato Mundial de Rally (WRC), abrangendo o período de 1977 a 2026.
 
-A escolha do tema também tem uma motivação pessoal, pois sou entusiasta das corridas de rally. Vejo as competições como uma oportunidade para cada equipe colocar à prova a engenhosidade de suas criações e exigir o máximo das habilidades de cada piloto. Além disso, o projeto representa uma oportunidade de conhecer melhor a história e as características dessa modalidade.
+A escolha do tema também tem uma motivação pessoal, pois sou entusiasta das corridas de rally. Vejo as competições como uma oportunidade para cada equipe colocar à prova a engenhosidade de suas criações e exigir o máximo das habilidades de cada piloto. Além disso, o projeto representa uma oportunidade de conhecer melhor a história e as características dessa competição.
 
 ## Dataset
 
