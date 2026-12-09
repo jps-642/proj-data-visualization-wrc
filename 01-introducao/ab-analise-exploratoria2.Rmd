@@ -1,0 +1,25 @@
+```{r}
+#Import dataset
+df = read.csv('https://raw.githubusercontent.com/jps-642/proj-data-visualization-wrc/refs/heads/main/03-anexos/wrc-winners-dataset.csv')
+```
+
+```{r}
+#Distribuição vitórias por tipo tração
+barplot(table(df$car_drivetrain),main='Qtd Vitórias por tipo Tração')
+
+```
+
+```{r}
+#Distribuição vitórias por tipo carro
+barplot(table(df$car_body_style),main='Qtd Vitórias por tipo Carro')
+```
+
+```{r}
+#Histograma de anos de experiência do piloto
+hist(df$driver_experience, main='Driver Experiance')
+```
+
+```{r}
+#Boxplot de anos de experiência do piloto
+boxplot(df$driver_experience, main='Driver Experiance')
+```
