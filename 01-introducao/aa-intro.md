@@ -28,9 +28,13 @@ Com base nesses conceitos, foram selecionadas duas perguntas que exploram difere
 
 ### Perguntas levantadas
 
-| Pergunta | Natureza | Atributo principal |
-|---|---|---|
-| A nacionalidade do piloto tem alguma relação com as vitórias? | Descritiva | driver_nationality |
-| O que os pilotos vencedores têm em comum? | Descritiva | driver |
+| Pergunta |
+|---|
+| A nacionalidade do piloto tem alguma relação com as vitórias? |
+| O que os pilotos vencedores têm em comum? |
 
 A intenção é explorar diferentes perspectivas do dataset e desenvolver visualizações capazes de comunicar os resultados de maneira clara, considerando os desafios relacionados à quantidade de categorias e à combinação de atributos.
+
+## Tipo de Análise
+
+Foi feita uma análise exploratória/descritiva dos atributos mais pertinentes do dataset para responder as perguntas propostas.
