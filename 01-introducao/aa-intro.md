@@ -26,7 +26,7 @@ Outro aspecto considerado foi a dimensionalidade, ou seja, a quantidade de atrib
 
 Com base nesses conceitos, foram selecionadas duas perguntas que exploram diferentes perspectivas do histórico de vitórias do WRC, priorizando atributos com menor quantidade de valores distintos.
 
-### Perguntas levantadas
+### Perguntas Selecionadas
 
 | Pergunta |
 |---|
