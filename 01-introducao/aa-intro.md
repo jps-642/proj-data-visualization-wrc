@@ -35,6 +35,6 @@ Com base nesses conceitos, foram selecionadas duas perguntas que exploram difere
 
 A intenção é explorar diferentes perspectivas do dataset e desenvolver visualizações capazes de comunicar os resultados de maneira clara, considerando os desafios relacionados à quantidade de categorias e à combinação de atributos.
 
-## Tipo de Análise
+## Tipo de análise
 
 Foi feita uma análise exploratória/descritiva dos atributos mais pertinentes do dataset para responder as perguntas propostas.
