@@ -37,4 +37,4 @@ A intenção é explorar diferentes perspectivas do dataset e desenvolver visual
 
 ## Tipo de análise
 
-Foi feita uma análise exploratória/descritiva dos atributos mais pertinentes do dataset para responder as perguntas propostas.
+A análise desenvolvida possui caráter exploratório e descritivo. Foram investigados os atributos mais relevantes do dataset com o objetivo de identificar padrões e características recorrentes no histórico de vitórias do WRC.
