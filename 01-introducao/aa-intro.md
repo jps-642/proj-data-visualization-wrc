@@ -10,7 +10,7 @@ A escolha do tema também tem uma motivação pessoal, pois sou entusiasta das c
 
 ## Dataset
 
-Este foi o dataset utilizado no desenvolvimento do projeto: [WRC Winners Dataset](https://github.com/jps-642/proj-data-visualization-wrc/blob/main/01-introducao/wrc-winners-dataset.csv).
+Este foi o dataset utilizado no desenvolvimento do projeto: [WRC Winners Dataset](https://github.com/jps-642/proj-data-visualization-wrc/blob/main/03-anexos/wrc-winners-dataset.csv).
 
 ## Objetivo
 
