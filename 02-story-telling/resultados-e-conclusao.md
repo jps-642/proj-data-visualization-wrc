@@ -12,7 +12,7 @@ Sim. Embora pilotos do mundo todo possam participar da competição, apenas pilo
 
 100% dos títulos analisados foram conquistados por pilotos europeus, 86% dos pilotos tem entre 9 e 17 anos de experiência em rally, 88% venceram utilizando carros com tração integral e 66% utilizaram modelos hatchback.
 
-# Justificativa visualizações
+# Escolha das visualizações
 
 ### Capítulo 2 - Visualização de mapa
 
