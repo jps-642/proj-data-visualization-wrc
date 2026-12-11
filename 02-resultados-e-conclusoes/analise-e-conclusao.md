@@ -19,10 +19,6 @@ O campeão típico é europeu, tem entre 9 e 17 anos de experiência (86% dos t�
 - **Barras (Capítulos 5 e 6):** barras verticais para variáveis com menos de 7 categorias (tração e carroceria) e barras horizontais para 7 ou mais (nacionalidades e ranking de pilotos), favorecendo a leitura e a comparação.
 - **Cards, ícones e imagens:** usados para comunicar os números principais e resumir os achados na conclusão.
 
-# Limitações
-
-Os resultados descrevem padrões observados no histórico de campeões e não estabelecem relações de causalidade nem capacidade de previsão. Além disso, o dataset não inclui os pilotos que não venceram, o que impede comparar campeões com os demais participantes. A experiência segue a definição da coluna `driver_experience` do dataset.
-
 # Desafios do projeto
 
 O principal desafio foi a quantidade de fatores que precisam ser considerados em um projeto de dados: entender as informações disponíveis, conectar perguntas aos dados, escolher as visualizações adequadas e levar em conta como as pessoas interpretam o que veem.
@@ -38,6 +34,10 @@ O principal desafio foi a quantidade de fatores que precisam ser considerados em
 **3. Considerar a percepção humana**
 - *Problema:* fatores humanos e fisiológicos influenciam como interpretamos cores, formas e tamanhos, e um gráfico correto pode ser difícil de ler.
 - *Solução:* usei poucas cores nos gráficos, eixos nomeados, títulos que já afirmam a conclusão e textos curtos de apoio. Também agrupei os temas por similaridade, dedicando um capítulo a cada característica dos campeões (nacionalidade, experiência, tração e carroceria). Assim, informações relacionadas ficam juntas, o que facilita a compreensão.
+
+# Limitações
+
+Os resultados descrevem padrões observados no histórico de campeões e não estabelecem relações de causalidade nem capacidade de previsão. Além disso, o dataset não inclui os pilotos que não venceram, o que impede comparar campeões com os demais participantes. A experiência segue a definição da coluna `driver_experience` do dataset.
 
 # Conclusão do projeto
 
