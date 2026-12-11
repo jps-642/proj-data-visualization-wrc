@@ -6,7 +6,7 @@ Para responder as perguntas de forma mais personalizada, foi criada uma apresent
 
 ### A nacionalidade do piloto tem alguma relação com as vitórias?
 
-Sim. Embora pilotos do mundo todo possam participar da competição, apenas pilotos europeus venceram até 2026. Além disso, pilotos de nacionalidade francesa e finlandesa concentram 70% dos títulos da analisados.
+Sim. Embora pilotos do mundo todo possam participar da competição, apenas pilotos europeus venceram até 2026. Além disso, pilotos de nacionalidade francesa e finlandesa concentram 70% dos títulos analisados.
 
 ### O que os pilotos vencedores têm em comum?
 
