@@ -32,7 +32,7 @@ O principal desafio foi a quantidade de fatores que precisam ser considerados em
 - *Solução:* priorizei atributos com poucas categorias e evitei cruzamentos que poluíam os gráficos, como a análise por década. O foco do projeto foi a clareza e a fácil assimilação das informações, com cada visualização comunicando uma única mensagem.
 
 **3. Considerar a percepção humana**
-- *Problema:* fatores humanos e fisiológicos influenciam como interpretamos cores, formas e tamanhos, e um gráfico correto pode ser difícil de ler.
+- *Problema:* fatores humanos e fisiológicos influenciam como interpretamos cores, formas, tamanhos e gráficos, de forma geral.
 - *Solução:* usei poucas cores nos gráficos, eixos nomeados, títulos que já afirmam a conclusão e textos curtos de apoio. Também agrupei os temas por similaridade, dedicando um capítulo a cada característica dos campeões (nacionalidade, experiência, tração e carroceria). Assim, informações relacionadas ficam juntas, o que facilita a compreensão.
 
 # Limitações
