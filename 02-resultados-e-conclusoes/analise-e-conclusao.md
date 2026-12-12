@@ -15,7 +15,7 @@ O campeão típico é europeu, tem entre 9 e 17 anos de experiência (86% dos t�
 # Escolha das visualizações
 
 - **Mapa (Capítulo 3):** permite verificar geograficamente, de forma intuitiva, de onde vêm os campeões.
-- **Histograma (Capítulo 4):** é o visual mais adequado para mostrar a distribuição da experiência, pois evidencia onde as vitórias se concentram. As linhas tracejadas destacam a faixa de 9 a 17 anos.
+- **Histograma (Capítulo 4):** é o visual mais adequado para mostrar a distribuição da experiência, pois evidencia onde as vitórias se concentram.
 - **Barras (Capítulos 5 e 6):** barras verticais para variáveis com menos de 7 categorias (tração e carroceria) e barras horizontais para 7 ou mais (nacionalidades e ranking de pilotos), favorecendo a leitura e a comparação.
 - **Cards, ícones e imagens:** usados para comunicar os números principais e resumir os achados na conclusão.
 
